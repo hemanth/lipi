@@ -54,7 +54,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&family=Noto+Sans+Gurmukhi:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Oriya:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&family=Noto+Sans+Gurmukhi:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Oriya:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
 
-  <link rel="stylesheet" href="index.css?v=8">
+  <link rel="stylesheet" href="index.css?v=9">
   <script>if(location.hash==='#editor'){document.documentElement.classList.add('direct-editor'); const isMobile = window.matchMedia('(max-width: 600px)').matches || 'ontouchstart' in window; if (!isMobile) setTimeout(() => document.getElementById('editor')?.focus(), 500);}</script>
   <style>.direct-editor #landing{display:none}.direct-editor #editor-view{display:flex!important}</style>
 </head>
@@ -67,7 +67,7 @@
     <div class="hero">
       <span class="hero-eyebrow">
         <span class="hero-eyebrow-dot"></span>
-        real-time streaming · 12 indic scripts
+        On-device · 12 Indic scripts
       </span>
 
       <div class="hero-word-stage">
@@ -80,7 +80,7 @@
       <p class="hero-tagline">Indic Voice Editor</p>
 
       <p class="hero-sub">
-        Speak natively in 12 Indic languages or dictate in English and translate live in your browser with Udgam Labs' Paar models.
+        Dictate in 12 Indic languages or translate English live in your browser.
       </p>
 
       <div class="hero-script-strip" id="hero-script-strip" role="group" aria-label="Preview Lipi across 12 Indic languages"></div>
@@ -100,8 +100,8 @@
     <section class="features" aria-label="Features">
       <div class="feature">
         <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-        <h2 class="feature-title">On-Device Swanada STT</h2>
-        <p class="feature-desc">16 kHz Conformer-CTC INT8 speech recognition in WASM SIMD with +EN code-switching and zero cloud servers.</p>
+        <h2 class="feature-title">On-Device STT</h2>
+        <p class="feature-desc">16 kHz Conformer-CTC INT8 in WASM SIMD. Zero server calls.</p>
       </div>
       <div class="feature">
         <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M21 12a9 9 0 0 1-9 9m9-9a9 9 0 0 0-9-9m9 9H3m9 9a9 9 0 0 1-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
@@ -110,13 +110,13 @@
       </div>
       <div class="feature">
         <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-        <h2 class="feature-title">In-Browser Paar NMT</h2>
-        <p class="feature-desc">Quantized Paar translation models run locally via Transformers.js with zero server round-trips.</p>
+        <h2 class="feature-title">Local Translation</h2>
+        <p class="feature-desc">Quantized Paar NMT models via Transformers.js inside your tab.</p>
       </div>
       <div class="feature">
         <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
-        <h2 class="feature-title">Full BiDi Editor</h2>
-        <p class="feature-desc">RTL Nastaliq support for Urdu, voice punctuation, auto-save, and .txt export.</p>
+        <h2 class="feature-title">BiDi Editor</h2>
+        <p class="feature-desc">RTL Nastaliq for Urdu, voice punctuation, auto-save, and .txt export.</p>
       </div>
     </section>
 
@@ -130,11 +130,11 @@
         </div>
         <div class="preview-body">
           ಲಿಪಿ · लिपि · লিপি · लिपी · లిపి · லிபி · લિપિ · لپی · ലിപി · ਲਿਪੀ · ଲିପି
-          <div class="preview-accent">Speak natively or translate English live across 12 Indic scripts…</div>
+          <div class="preview-accent">Speak or type across 12 Indic scripts.</div>
         </div>
         <div class="preview-rec-row">
           <span class="preview-rec-dot"></span>
-          <span class="preview-rec-text">Click the red dot to stream</span>
+          <span class="preview-rec-text">Press the mic to dictate</span>
         </div>
       </div>
     </section>
@@ -200,7 +200,7 @@
         <div class="lang-popover" id="lang-popover" hidden>
           <div class="lang-popover-head">
             <span class="lang-popover-title">Target Script</span>
-            <span class="lang-popover-badge">12 · Paar</span>
+            <span class="lang-popover-meta">12 · Paar</span>
           </div>
           <div class="lang-menu" id="lang-menu" role="listbox" aria-label="Select Indic language"></div>
         </div>
